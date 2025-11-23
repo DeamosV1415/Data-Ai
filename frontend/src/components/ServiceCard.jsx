@@ -6,26 +6,23 @@ import { ArrowRight } from 'lucide-react';
  * 
  * Usage:
  * <ServiceCard
- *   icon={<YourIcon size={32} />}
+ *   icon={<YourIcon size={36} />}
  *   title="Service Title"
  *   description="Service description"
- *   accentColor="purple" // purple, blue, orange, pink, green, grey
  * />
  */
-const ServiceCard = ({ icon, title, description, accentColor = 'purple' }) => {
-  const accentClass = `accent-${accentColor}`;
-
+const ServiceCard = ({ icon, title, description }) => {
   return (
-    <div className={`service-card ${accentClass}`}>
+    <div className="service-card">
       <div className="service-icon">
         {icon}
       </div>
-      <h3 className="heading-3 mt-3">{title}</h3>
-      <p className="body-small mt-2" style={{ color: 'var(--text-secondary)', flexGrow: 1 }}>
+      <h3 className="heading-3" style={{ marginTop: '1.5rem' }}>{title}</h3>
+      <p className="body-small" style={{ color: 'var(--text-secondary)', flexGrow: 1, marginTop: '1rem' }}>
         {description}
       </p>
-      <div className="service-arrow mt-3">
-        <ArrowRight size={20} />
+      <div className="service-arrow" style={{ marginTop: '1.5rem' }}>
+        <ArrowRight size={22} />
       </div>
     </div>
   );
